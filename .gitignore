@@ -1,0 +1,10 @@
+*.out
+*.vcd
+*.lxt
+.DS_Store
+tags
+lint.log script src
+async_fifo_syn.v
+syn/*/*_syn.v
+lint.log
+sim/svut.log
